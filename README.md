@@ -1,1 +1,6 @@
-# yoyo-claude-web
+# 体調管理アプリ
+
+日々の体調を記録・振り返りできるアプリを開発するプロジェクトです。
+
+現在はプロジェクトの初期セットアップ段階です。
+要件と未決定事項は [docs/requirements.md](docs/requirements.md) を参照してください。
