@@ -4,3 +4,7 @@
 
 現在はプロジェクトの初期セットアップ段階です。
 要件と未決定事項は [docs/requirements.md](docs/requirements.md) を参照してください。
+
+## 開発を始めるには
+
+ローカルでの開発フォルダの作り方は [docs/setup.md](docs/setup.md) を参照してください。
